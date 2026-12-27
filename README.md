@@ -1,28 +1,14 @@
-# FitMe yasal sayfaları (GitHub Pages)
+# FitMe legal pages / yasal sayfalar (GitHub Pages)
 
-Statik, bağımlılıksız sayfalar: `index.html`, `gizlilik.html` (Gizlilik Politikası + KVKK aydınlatma),
-`kosullar.html` (Kullanım Koşulları), `hesap-silme.html` (Google Play'in istediği hesap silme sayfası),
-`destek.html` (App Store'un istediği destek sayfası). Açık/koyu tema, mobil uyumlu; dış font veya
-izleme betiği yok.
+Yayın: https://cihatcelik.github.io/fitme-legal/ (repo: cihatcelik/fitme-legal)
 
-## Bilgiler
-Veri sorumlusu: Elapps · İletişim: elappsco@gmail.com. KVKK aydınlatma metnine yazışma adresi eklemek istersen `gizlilik.html` 1. bölüme ekle.
+| Türkçe | English | Mağaza alanı |
+|---|---|---|
+| gizlilik.html | privacy.html | App Store "Privacy Policy URL", Google Play "Gizlilik politikası" |
+| kosullar.html | terms.html | Uygulama içi koşullar / abonelik için "Terms of Use (EULA)" |
+| hesap-silme.html | delete-account.html | Google Play → Veri güvenliği → "Hesap silme URL'si" |
+| destek.html | support.html | App Store "Support URL" |
 
-Metinler uygulamanın bugünkü davranışına göre yazıldı (veri akışları, sağlayıcılar, saklama). Uygulamada
-veri akışı değişirse (yeni sağlayıcı, analiz aracı, Premium ile yapay zekâ etiketleme vb.) metni güncelle.
-Yayın öncesi bir hukukçuya okutman önerilir.
-
-## GitHub Pages
-1. Bu klasörün içeriğini ayrı bir depoya (ör. `fitme-legal`) kopyala ve push et.
-2. GitHub → Settings → Pages → Source: *Deploy from a branch*, `main` / `(root)`.
-3. Adresler: `https://cihatcelik.github.io/fitme-legal/gizlilik.html` vb.
-
-## Uygulamaya bağlama
-Uygulama `.env`:
-```
-EXPO_PUBLIC_PRIVACY_URL=https://cihatcelik.github.io/fitme-legal/gizlilik.html
-EXPO_PUBLIC_TERMS_URL=https://cihatcelik.github.io/fitme-legal/kosullar.html
-```
-Mağaza formları:
-- App Store Connect: Privacy Policy URL → gizlilik.html, Support URL → destek.html
-- Google Play Console: Gizlilik politikası → gizlilik.html, Veri güvenliği → Hesap silme URL'si → hesap-silme.html
+Geliştirici: Elapps · İletişim: elappsco@gmail.com. Metinler uygulamanın bugünkü veri akışlarına göre yazıldı;
+yeni bir sağlayıcı, analiz aracı veya veri türü eklenirse (ör. Premium ile yapay zekâ etiketleme) güncelle.
+Sayfaları güncelledikten sonra bu klasörü fitme-legal deposuna kopyalayıp push et.

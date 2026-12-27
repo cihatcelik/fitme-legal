@@ -39,3 +39,8 @@ ol.steps li { counter-increment: s; position: relative; padding-left: 40px; marg
 ol.steps li::before { content: counter(s); position: absolute; left: 0; top: 1px; width: 26px; height: 26px; border-radius: 13px; background: var(--ink); color: var(--bg); font-size: 14px; font-weight: 600; display: grid; place-items: center; }
 footer { margin-top: 64px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--ink2); font-size: 14px; }
 @media (max-width: 520px) { h1 { font-size: 32px; } nav a { margin-left: 10px; font-size: 14px; } header.top { flex-wrap: wrap; } }
+nav a.lang { color: var(--accent); border: 1px solid var(--line); border-radius: 999px; padding: 3px 10px; }
+main h2[lang] { margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--line); font-size: 32px; }
+nav { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 6px 16px; }
+nav a { margin-left: 0; white-space: nowrap; }
+@media (max-width: 520px) { nav { justify-content: flex-start; gap: 6px 14px; } }
